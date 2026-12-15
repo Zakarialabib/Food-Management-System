@@ -1,4 +1,4 @@
-# 🍽️ Premium Fruit Bar Management System
+# 🍽️ Food Management System
 
 A modern, comprehensive system built using the **TALL stack (Tailwind CSS, Alpine.js, Livewire, Laravel)**. This application streamlines the operations of a premium fruit bar, specializing in fresh juices, fruit salads, and fruit-based desserts.
 
